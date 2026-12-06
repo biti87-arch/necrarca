@@ -678,16 +678,16 @@
   "tipo": "Spirito",
   "taglia_raw": "Media",
   "combattente": false,
-  "stat": "For −4, Des +4 — Velocità: volo 12 m (max 1 m fino al 16° livello) — Deviazione: +2",
+  "stat": "For −4, Des +4 — Velocità: volo 12 m (max 1 m fino al 17° livello) — Deviazione: +2",
   "taglia": "Media",
   "sciame": false,
   "descr": "Non ha una forma precisa: si estende lungo le superfici come un'ombra proiettata da una luce che non c'è, e si addensa dove vuole colpire. Il freddo che precede il suo tocco non è quello del vento: è la sensazione di qualcosa che ti attraversa e porta via un pezzo di ciò che eri.",
   "note": [
-   "Tipo Spirito → Semicorporeo (vedi Semicorporeo e Incorporeo): 50% danni non magici, 75% magici; attraversa solidi. Arma Accurata automatica. Bonus CA di deviazione (vale anche su CA di contatto). Volo max 1 m fino al 16° livello."
+   "Tipo Spirito → Semicorporeo (vedi Semicorporeo e Incorporeo): 50% danni non magici, 75% magici; attraversa solidi. Arma Accurata automatica. Bonus CA di deviazione (vale anche su CA di contatto). Volo max 1 m fino al 17° livello."
   ],
   "for": -4,
   "des": 4,
-  "velocita": "volo 12 m (max 1 m fino al 16° livello)",
+  "velocita": "volo 12 m (max 1 m fino al 17° livello)",
   "ca_tipo": "deviazione",
   "ca": 2,
   "campi": {
@@ -720,16 +720,16 @@
   "tipo": "Spirito",
   "taglia_raw": "Media",
   "combattente": false,
-  "stat": "For −4, Des +2 — Velocità: 6 m + volo 12 m perfetto (max 1 m fino al 16° livello) — Deviazione: +2",
+  "stat": "For −4, Des +2 — Velocità: 6 m + volo 12 m perfetto (max 1 m fino al 17° livello) — Deviazione: +2",
   "taglia": "Media",
   "sciame": false,
   "descr": "Balbetta senza sosta, con una voce troppo sottile per distinguere le parole. Chi l'ha sentita da vicino dice che i suoni sembravano quasi avere senso — sembravano rispondere alle proprie domande — ma quando ci si è alzati non si ricordava nulla. Solo la stanchezza. Solo il silenzio che non se ne andava.",
   "note": [
-   "Tipo Spirito → Semicorporeo (vedi Semicorporeo e Incorporeo): 50% danni non magici, 75% magici; attraversa solidi. Arma Accurata automatica. Bonus CA di deviazione (vale anche su CA di contatto). Volo max 1 m fino al 16° livello."
+   "Tipo Spirito → Semicorporeo (vedi Semicorporeo e Incorporeo): 50% danni non magici, 75% magici; attraversa solidi. Arma Accurata automatica. Bonus CA di deviazione (vale anche su CA di contatto). Volo max 1 m fino al 17° livello."
   ],
   "for": -4,
   "des": 2,
-  "velocita": "6 m + volo 12 m perfetto (max 1 m fino al 16° livello)",
+  "velocita": "6 m + volo 12 m perfetto (max 1 m fino al 17° livello)",
   "ca_tipo": "deviazione",
   "ca": 2,
   "campi": {
@@ -802,7 +802,7 @@
   "tipo": "Disarticolato",
   "taglia_raw": "Minuscola",
   "combattente": false,
-  "stat": "For −4, Des +4 — Velocità: 3 m + volo 18 m perfetto (max 1 m fino al 16° livello) — CA naturale: +0 (+2 da taglia Minuscola)",
+  "stat": "For −4, Des +4 — Velocità: 3 m + volo 18 m perfetto (max 1 m fino al 17° livello) — CA naturale: +0 (+2 da taglia Minuscola)",
   "taglia": "Minuscola",
   "sciame": false,
   "descr": "È grande come un sasso e bianco come osso, con due ali membranose che sbattono senza fare rumore. Sembra quasi un insetto — finché non apre le fauci. Il dente è ancora integro, con le radici esposte e pulsanti, e quando morde strappa qualcosa che non è solo carne.",
@@ -811,7 +811,7 @@
   ],
   "for": -4,
   "des": 4,
-  "velocita": "3 m + volo 18 m perfetto (max 1 m fino al 16° livello)",
+  "velocita": "3 m + volo 18 m perfetto (max 1 m fino al 17° livello)",
   "ca_tipo": "naturale",
   "ca": 0,
   "campi": {
@@ -1065,16 +1065,16 @@
   "tipo": "Spirito",
   "taglia_raw": "Media",
   "combattente": false,
-  "stat": "For −2, Des +6 — Velocità: volo 18 m perfetto (max 1 m fino al 16° livello) — Deviazione: +3",
+  "stat": "For −2, Des +6 — Velocità: volo 18 m perfetto (max 1 m fino al 17° livello) — Deviazione: +3",
   "taglia": "Media",
   "sciame": false,
   "descr": "Non ha peso, non ha suono, non ha presenza — finché non decide di averla. Il freddo che porta con sé non è quello dell'inverno: è il freddo di qualcosa che ti svuota dall'interno, una sottrazione lenta che non si ferma finché non hai smesso di muoverti.",
   "note": [
-   "Tipo Spirito → Semicorporeo (vedi Semicorporeo e Incorporeo): 50% danni non magici, 75% magici; attraversa solidi. Arma Accurata automatica. Bonus CA di deviazione (vale anche su CA di contatto). Volo max 1 m fino al 16° livello."
+   "Tipo Spirito → Semicorporeo (vedi Semicorporeo e Incorporeo): 50% danni non magici, 75% magici; attraversa solidi. Arma Accurata automatica. Bonus CA di deviazione (vale anche su CA di contatto). Volo max 1 m fino al 17° livello."
   ],
   "for": -2,
   "des": 6,
-  "velocita": "volo 18 m perfetto (max 1 m fino al 16° livello)",
+  "velocita": "volo 18 m perfetto (max 1 m fino al 17° livello)",
   "ca_tipo": "deviazione",
   "ca": 3,
   "campi": {
@@ -1107,16 +1107,16 @@
   "tipo": "Spirito",
   "taglia_raw": "Media",
   "combattente": false,
-  "stat": "For −4, Des +4 — Velocità: volo 12 m perfetto (max 1 m fino al 16° livello) — Deviazione: +3",
+  "stat": "For −4, Des +4 — Velocità: volo 12 m perfetto (max 1 m fino al 17° livello) — Deviazione: +3",
   "taglia": "Media",
   "sciame": false,
   "descr": "Il lamento arriva prima della forma: un suono lungo e sottile che sale e scende senza logica, che rimbalza tra le pareti e sembra provenire da ogni direzione. Quando la si vede, è già troppo vicina — e quando urla, è già troppo tardi.",
   "note": [
-   "Tipo Spirito → Semicorporeo (vedi Semicorporeo e Incorporeo): 50% danni non magici, 75% magici; attraversa solidi. Arma Accurata automatica. Bonus CA di deviazione. Volo max 1 m fino al 16° livello. Il tocco cura gli altri non morti adiacenti, mai il Carnaio (ruolo esclusivo del Sanguigno, Categoria IV)."
+   "Tipo Spirito → Semicorporeo (vedi Semicorporeo e Incorporeo): 50% danni non magici, 75% magici; attraversa solidi. Arma Accurata automatica. Bonus CA di deviazione. Volo max 1 m fino al 17° livello. Il tocco cura gli altri non morti adiacenti, mai il Carnaio (ruolo esclusivo del Sanguigno, Categoria IV)."
   ],
   "for": -4,
   "des": 4,
-  "velocita": "volo 12 m perfetto (max 1 m fino al 16° livello)",
+  "velocita": "volo 12 m perfetto (max 1 m fino al 17° livello)",
   "ca_tipo": "deviazione",
   "ca": 3,
   "campi": {
@@ -1148,7 +1148,7 @@
   "tipo": "Disarticolato",
   "taglia_raw": "Minuscola — sciame",
   "combattente": false,
-  "stat": "For −2, Des +6 — Velocità: 6 m + volo 9 m (max 1 m fino al 16° livello) — CA naturale: +0 (+2 da taglia Minuscola)",
+  "stat": "For −2, Des +6 — Velocità: 6 m + volo 9 m (max 1 m fino al 17° livello) — CA naturale: +0 (+2 da taglia Minuscola)",
   "taglia": "Minuscola",
   "sciame": true,
   "descr": "Non è uno sciame di insetti: il rumore è sbagliato, troppo duro, troppo secco. Centinaia di frammenti — costole spezzate, vertebre, dita disarticolate — che si muovono come un banco di pesci in cerca di carne su cui affilarsi.",
@@ -1157,7 +1157,7 @@
   ],
   "for": -2,
   "des": 6,
-  "velocita": "6 m + volo 9 m (max 1 m fino al 16° livello)",
+  "velocita": "6 m + volo 9 m (max 1 m fino al 17° livello)",
   "ca_tipo": "naturale",
   "ca": 0,
   "campi": {
@@ -1233,7 +1233,7 @@
   "tipo": "Disarticolato",
   "taglia_raw": "Piccolo",
   "combattente": false,
-  "stat": "For +0, Des +4 — Velocità: volo 12 m (manovrabilità media, max 1 m fino al 16° livello) — CA naturale: +1 (+1 da taglia Piccola)",
+  "stat": "For +0, Des +4 — Velocità: volo 12 m (manovrabilità media, max 1 m fino al 17° livello) — CA naturale: +1 (+1 da taglia Piccola)",
   "taglia": "Piccola",
   "sciame": false,
   "descr": "È una pelle senza corpo — o meglio, è una pelle che ha deciso di non averne più bisogno. Fluttua con una grazia morbida e silenziosa, e quando si drappeggia attorno a un cadavere ne assume la forma con una fedeltà che spaventa più dell'aspetto originale.",
@@ -1242,7 +1242,7 @@
   ],
   "for": 0,
   "des": 4,
-  "velocita": "volo 12 m (manovrabilità media, max 1 m fino al 16° livello)",
+  "velocita": "volo 12 m (manovrabilità media, max 1 m fino al 17° livello)",
   "ca_tipo": "naturale",
   "ca": 1,
   "campi": {
@@ -1494,16 +1494,16 @@
   "tipo": "Spirito",
   "taglia_raw": "Media",
   "combattente": false,
-  "stat": "For −2, Des +6 — Velocità: volo 15 m perfetto (max 1 m fino al 16° livello) — Deviazione: +4",
+  "stat": "For −2, Des +6 — Velocità: volo 15 m perfetto (max 1 m fino al 17° livello) — Deviazione: +4",
   "taglia": "Media",
   "sciame": false,
   "descr": "Non parla: sussurra. Il suono è troppo basso per capire le parole, ma abbastanza alto da impedire di ignorarlo. Chi resta in ascolto troppo a lungo smette di capire cosa sta facendo e perché. Chi si avvicina abbastanza scopre che le voci sembrano rispondergli, e che la risposta è sempre la stessa: avvicinarsi ancora.",
   "note": [
-   "Tipo Spirito → Semicorporeo (vedi Semicorporeo e Incorporeo): 50% danni non magici, 75% magici; attraversa solidi. Arma Accurata automatica. Bonus CA di deviazione (vale anche su CA di contatto). Volo libero dal 17°."
+   "Tipo Spirito → Semicorporeo (vedi Semicorporeo e Incorporeo): 50% danni non magici, 75% magici; attraversa solidi. Arma Accurata automatica. Bonus CA di deviazione (vale anche su CA di contatto). Volo libero dal 18°."
   ],
   "for": -2,
   "des": 6,
-  "velocita": "volo 15 m perfetto (max 1 m fino al 16° livello)",
+  "velocita": "volo 15 m perfetto (max 1 m fino al 17° livello)",
   "ca_tipo": "deviazione",
   "ca": 4,
   "campi": {
@@ -1535,7 +1535,7 @@
   "tipo": "Spirito",
   "taglia_raw": "Media",
   "combattente": false,
-  "stat": "For −2, Des +4 — Velocità: volo 12 m perfetto (max 1 m fino al 16° livello) — Deviazione: +4",
+  "stat": "For −2, Des +4 — Velocità: volo 12 m perfetto (max 1 m fino al 17° livello) — Deviazione: +4",
   "taglia": "Media",
   "sciame": false,
   "descr": "Sembra quasi trasparente, come un'impronta lasciata nell'aria da qualcosa che non c'è più. Ma il tocco è reale — freddo, preciso, succhiante. Non lascia ferite visibili: lascia stanchezza, la sensazione di essere stati svuotati dall'interno. Il Carnaio invece si scalda.",
@@ -1544,7 +1544,7 @@
   ],
   "for": -2,
   "des": 4,
-  "velocita": "volo 12 m perfetto (max 1 m fino al 16° livello)",
+  "velocita": "volo 12 m perfetto (max 1 m fino al 17° livello)",
   "ca_tipo": "deviazione",
   "ca": 4,
   "campi": {
@@ -1576,7 +1576,7 @@
   "tipo": "Disarticolato",
   "taglia_raw": "Minuscola — sciame",
   "combattente": false,
-  "stat": "For −2, Des +6 — Velocità: volo 12 m (max 1 m fino al 16° livello) — CA naturale: +1 (+2 da taglia Minuscola)",
+  "stat": "For −2, Des +6 — Velocità: volo 12 m (max 1 m fino al 17° livello) — CA naturale: +1 (+2 da taglia Minuscola)",
   "taglia": "Minuscola",
   "sciame": true,
   "descr": "Decine di teschi che volano in formazione caotica, mandibole schioccanti, orbite che puntano in ogni direzione. Il rumore che fanno da soli è già insopportabile; ma è l'urlo corale, quando decidono di emetterlo tutti insieme, che rompe la volontà.",
@@ -1585,7 +1585,7 @@
   ],
   "for": -2,
   "des": 6,
-  "velocita": "volo 12 m (max 1 m fino al 16° livello)",
+  "velocita": "volo 12 m (max 1 m fino al 17° livello)",
   "ca_tipo": "naturale",
   "ca": 1,
   "campi": {
@@ -1709,16 +1709,16 @@
   "tipo": "Ghoul",
   "taglia_raw": "Media",
   "combattente": false,
-  "stat": "For +2, Des +6 — Velocità: 9 m + volo 12 m (manovrabilità buona, max 1 m fino al 16° livello) — CA naturale: +3",
+  "stat": "For +2, Des +6 — Velocità: 9 m + volo 12 m (manovrabilità buona, max 1 m fino al 17° livello) — CA naturale: +3",
   "taglia": "Media",
   "sciame": false,
   "descr": "Le costole sono esposte, le orbite vuote tranne per due punti di luce che si spostano lentamente. Vola senza fare rumore e si ferma lontano, e quando tende il suo arco d'osso non mira al corpo: mira a qualcosa di più profondo. Chi viene colpito da quelle frecce sente che manca qualcosa, qualcosa che non si vede sulle mappe dell'anatomia.",
   "note": [
-   "Arco spettrale: colpisce la CA di contatto (touch AC) — le frecce attraversano armature e scudi. Volo libero dal 17° livello."
+   "Arco spettrale: colpisce la CA di contatto (touch AC) — le frecce attraversano armature e scudi. Volo libero dal 18° livello."
   ],
   "for": 2,
   "des": 6,
-  "velocita": "9 m + volo 12 m (manovrabilità buona, max 1 m fino al 16° livello)",
+  "velocita": "9 m + volo 12 m (manovrabilità buona, max 1 m fino al 17° livello)",
   "ca_tipo": "naturale",
   "ca": 3,
   "campi": {
@@ -1795,16 +1795,16 @@
   "tipo": "Spirito",
   "taglia_raw": "Grande",
   "combattente": false,
-  "stat": "For +6, Des +2 — Velocità: 9 m + volo 9 m perfetto (max 1 m fino al 16° livello) — Deviazione: +5",
+  "stat": "For +6, Des +2 — Velocità: 9 m + volo 9 m perfetto (max 1 m fino al 17° livello) — Deviazione: +5",
   "taglia": "Grande",
   "sciame": false,
   "descr": "È grande e vuoto, con un torace trasparente dove le anime imprigionate si muovono in circolo come pesci in una boccia. Non mangia la carne: mangia ciò che la muove. Chi viene toccato sente una sottrazione impossibile da descrivere — qualcosa come perdere un'opinione su sé stessi.",
   "note": [
-   "Tipo Spirito → Semicorporeo (vedi Semicorporeo e Incorporeo): 50% danni non magici, 75% magici; attraversa solidi. Arma Accurata (facoltativa: con For +6 conviene usare Forza). Bonus CA di deviazione. Taglia Grande: portata 1,5 m, BCM/DMC +2, −1 TxC e −1 CA da taglia. Volo libero dal 17°."
+   "Tipo Spirito → Semicorporeo (vedi Semicorporeo e Incorporeo): 50% danni non magici, 75% magici; attraversa solidi. Arma Accurata (facoltativa: con For +6 conviene usare Forza). Bonus CA di deviazione. Taglia Grande: portata 1,5 m, BCM/DMC +2, −1 TxC e −1 CA da taglia. Volo libero dal 18°."
   ],
   "for": 6,
   "des": 2,
-  "velocita": "9 m + volo 9 m perfetto (max 1 m fino al 16° livello)",
+  "velocita": "9 m + volo 9 m perfetto (max 1 m fino al 17° livello)",
   "ca_tipo": "deviazione",
   "ca": 5,
   "campi": {
@@ -1836,16 +1836,16 @@
   "tipo": "Spirito",
   "taglia_raw": "Media",
   "combattente": false,
-  "stat": "For −4, Des +8 — Velocità: volo 18 m perfetto (max 1 m fino al 16° livello) — Deviazione: +5",
+  "stat": "For −4, Des +8 — Velocità: volo 18 m perfetto (max 1 m fino al 17° livello) — Deviazione: +5",
   "taglia": "Media",
   "sciame": false,
   "descr": "La forma è appena abbozzata, come il ricordo di una donna visto da troppo lontano. Vola senza toccare nulla, lasciando un silenzio preciso ovunque passi, e quando decide di urlare il suono non esce come un grido normale: esce come qualcosa che si rompe, qualcosa di strutturale, e tutto ciò che era tenuto insieme smette di esserlo.",
   "note": [
-   "Tipo Spirito → Semicorporeo (vedi Semicorporeo e Incorporeo). Arma Accurata automatica. Bonus CA di deviazione. Volo libero dal 17°. Nota: il tocco cura gli altri non morti adiacenti, mai il Carnaio (ruolo esclusivo del Sanguigno, Categoria IV)."
+   "Tipo Spirito → Semicorporeo (vedi Semicorporeo e Incorporeo). Arma Accurata automatica. Bonus CA di deviazione. Volo libero dal 18°. Nota: il tocco cura gli altri non morti adiacenti, mai il Carnaio (ruolo esclusivo del Sanguigno, Categoria IV)."
   ],
   "for": -4,
   "des": 8,
-  "velocita": "volo 18 m perfetto (max 1 m fino al 16° livello)",
+  "velocita": "volo 18 m perfetto (max 1 m fino al 17° livello)",
   "ca_tipo": "deviazione",
   "ca": 5,
   "campi": {
