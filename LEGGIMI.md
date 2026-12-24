@@ -25,3 +25,6 @@ Nella pagina **Releases** ci sono anche le versioni `win-1.0.N` con due file:
 - `Necrarca-…-installazione.exe` — installa l'app con collegamento nel menu Start.
 
 Al primo avvio Windows può mostrare "PC protetto" (l'app non ha una firma a pagamento): scegli **Ulteriori informazioni → Esegui comunque**. La compilazione è in `.github/workflows/windows.yml` e usa Electron (cartella `desktop/`).
+
+## Licenza
+Si può scaricare, usare e modificare gratuitamente; il programma e i testi originali non si possono vendere. Le regole di gioco sono distribuite con la Open Game License 1.0a. Dettagli in [LICENZE.md](LICENZE.md), testo completo in [OGL.md](OGL.md).
